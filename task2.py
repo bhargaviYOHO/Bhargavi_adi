@@ -25,6 +25,7 @@ with open("students.csv","r") as file:
             print(student["name"],student["marks"])
 #save and read  json f
 with open("students.json","w") as file:
+    
     json.dump(students , file ,indent=2)
 
 with open("students.json","r") as file:
