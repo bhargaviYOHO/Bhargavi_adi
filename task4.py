@@ -105,3 +105,5 @@ plt.savefig("monthly_sales_line.png", dpi=300)
 plt.close(fig)
 
 print("Generated all 4 PNG charts successfully.")
+
+
